@@ -1,4 +1,4 @@
-# -inf01087_lab8_william-falenski
+# inf01087_lab8_william-falenski
 
 AI Usage Statement
 
