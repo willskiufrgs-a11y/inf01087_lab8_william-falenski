@@ -1,0 +1,17 @@
+Prompts utilizados:
+(23:23 - 30/11/2026):
+    o que é concorência na ciencia da computação?
+
+(23:43 - 30/11/2026):
+    Explique o conceito de concorrência para um estudante do terceiro semestre de Ciência da Computação; Sejá breve e inclua exemplos na linguagem C.
+
+(22:38 01/12/2026):
+    gere um programa simples de relogio
+
+(23:09 01/12/2026):
+    gere programa timer em C; Ele deve rodar no terminal linux; ao ser executado, deve informar as opçoes; o usuario deve ser capaz de informar um valor de segundos, minutos ou horas e iniciar o timer; O tempo restante deve ficar aparecendo até seu fim; Se possivel, implemente um pequeno som quando o tempo esgotar
+    
+
+    
+
+
